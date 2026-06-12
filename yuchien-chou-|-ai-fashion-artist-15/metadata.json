@@ -1,0 +1,6 @@
+{
+  "name": "YUCHIEN CHOU | AI Fashion Artist",
+  "description": "The digital portfolio of Yuchien Chou. Speculative luxury, AI-generated fashion, and hyper-real video synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
